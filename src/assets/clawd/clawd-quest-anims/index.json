@@ -1,0 +1,252 @@
+[
+  {
+    "name": "BreakDancing",
+    "cat": "Core",
+    "w": 34,
+    "h": 32,
+    "fps": 12,
+    "frames": 149,
+    "wscale": 272,
+    "hscale": 256
+  },
+  {
+    "name": "Confetti",
+    "cat": "Reactive",
+    "w": 41,
+    "h": 37,
+    "fps": 12,
+    "frames": 34,
+    "wscale": 328,
+    "hscale": 296
+  },
+  {
+    "name": "CrabWalking",
+    "cat": "Core",
+    "w": 24,
+    "h": 17,
+    "fps": 12,
+    "frames": 20,
+    "wscale": 192,
+    "hscale": 136
+  },
+  {
+    "name": "DancingHappy",
+    "cat": "Core",
+    "w": 24,
+    "h": 17,
+    "fps": 12,
+    "frames": 40,
+    "wscale": 192,
+    "hscale": 136
+  },
+  {
+    "name": "Desktop",
+    "cat": "Reactive",
+    "w": 36,
+    "h": 16,
+    "fps": 12,
+    "frames": 88,
+    "wscale": 288,
+    "hscale": 128
+  },
+  {
+    "name": "Disappointed",
+    "cat": "Core",
+    "w": 24,
+    "h": 18,
+    "fps": 12,
+    "frames": 44,
+    "wscale": 192,
+    "hscale": 144
+  },
+  {
+    "name": "Dizzy",
+    "cat": "Core",
+    "w": 28,
+    "h": 17,
+    "fps": 12,
+    "frames": 41,
+    "wscale": 224,
+    "hscale": 136
+  },
+  {
+    "name": "Excited",
+    "cat": "Core",
+    "w": 24,
+    "h": 17,
+    "fps": 12,
+    "frames": 23,
+    "wscale": 192,
+    "hscale": 136
+  },
+  {
+    "name": "Facepalm",
+    "cat": "Core",
+    "w": 24,
+    "h": 16,
+    "fps": 12,
+    "frames": 35,
+    "wscale": 192,
+    "hscale": 128
+  },
+  {
+    "name": "Hula",
+    "cat": "Persona",
+    "w": 30,
+    "h": 16,
+    "fps": 12,
+    "frames": 54,
+    "wscale": 240,
+    "hscale": 128
+  },
+  {
+    "name": "Jumping",
+    "cat": "Core",
+    "w": 24,
+    "h": 30,
+    "fps": 12,
+    "frames": 21,
+    "wscale": 192,
+    "hscale": 240
+  },
+  {
+    "name": "JumpingHappy",
+    "cat": "Core",
+    "w": 24,
+    "h": 30,
+    "fps": 12,
+    "frames": 21,
+    "wscale": 192,
+    "hscale": 240
+  },
+  {
+    "name": "Laptop",
+    "cat": "Reactive",
+    "w": 34,
+    "h": 23,
+    "fps": 12,
+    "frames": 43,
+    "wscale": 272,
+    "hscale": 184
+  },
+  {
+    "name": "Lightbulb",
+    "cat": "Reactive",
+    "w": 24,
+    "h": 32,
+    "fps": 12,
+    "frames": 50,
+    "wscale": 192,
+    "hscale": 256
+  },
+  {
+    "name": "LookingAround",
+    "cat": "Core",
+    "w": 24,
+    "h": 16,
+    "fps": 12,
+    "frames": 31,
+    "wscale": 192,
+    "hscale": 128
+  },
+  {
+    "name": "LookingAroundEyesOnly",
+    "cat": "Core",
+    "w": 24,
+    "h": 16,
+    "fps": 12,
+    "frames": 42,
+    "wscale": 192,
+    "hscale": 128
+  },
+  {
+    "name": "Meditating",
+    "cat": "Core",
+    "w": 24,
+    "h": 16,
+    "fps": 12,
+    "frames": 60,
+    "wscale": 192,
+    "hscale": 128
+  },
+  {
+    "name": "Pointing",
+    "cat": "Core",
+    "w": 28,
+    "h": 21,
+    "fps": 12,
+    "frames": 43,
+    "wscale": 224,
+    "hscale": 168
+  },
+  {
+    "name": "Running",
+    "cat": "Core",
+    "w": 25,
+    "h": 17,
+    "fps": 12,
+    "frames": 20,
+    "wscale": 200,
+    "hscale": 136
+  },
+  {
+    "name": "Spark",
+    "cat": "Reactive",
+    "w": 35,
+    "h": 31,
+    "fps": 12,
+    "frames": 73,
+    "wscale": 280,
+    "hscale": 248
+  },
+  {
+    "name": "Swaying",
+    "cat": "Core",
+    "w": 28,
+    "h": 17,
+    "fps": 12,
+    "frames": 49,
+    "wscale": 224,
+    "hscale": 136
+  },
+  {
+    "name": "Thinking",
+    "cat": "Reactive",
+    "w": 24,
+    "h": 29,
+    "fps": 12,
+    "frames": 38,
+    "wscale": 192,
+    "hscale": 232
+  },
+  {
+    "name": "Turning",
+    "cat": "Core",
+    "w": 24,
+    "h": 17,
+    "fps": 12,
+    "frames": 29,
+    "wscale": 192,
+    "hscale": 136
+  },
+  {
+    "name": "Walking",
+    "cat": "Core",
+    "w": 24,
+    "h": 18,
+    "fps": 12,
+    "frames": 28,
+    "wscale": 192,
+    "hscale": 144
+  },
+  {
+    "name": "Waving",
+    "cat": "Core",
+    "w": 24,
+    "h": 21,
+    "fps": 12,
+    "frames": 17,
+    "wscale": 192,
+    "hscale": 168
+  }
+]
