@@ -209,6 +209,76 @@ export const groups: AssetGroup[] = [
       },
     ],
   },
+  {
+    id: 'mark',
+    title: '工作指示动效',
+    hint: '工具调用行前面那颗会动的小标记，按当前动作切换，受阻时统一换成圆环',
+    items: [
+      {
+        key: 'working-marks/Clawd-WorkingMark-Default.webp',
+        title: 'WorkingMark-Default',
+        desc: '默认待机：三点缓慢呼吸，还没落到具体动作时用它',
+        meta: '48×48px · 70 帧 · 2.3s',
+        download: 'Clawd-WorkingMark-Default.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Think.webp',
+        title: 'WorkingMark-Think',
+        desc: '思考：三点绕圈，第 54 帧是可重入的循环接缝',
+        meta: '48×48px · 141 帧 · 4.7s',
+        download: 'Clawd-WorkingMark-Think.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Search.webp',
+        title: 'WorkingMark-Search',
+        desc: '搜索：三点左右交替，用于联网检索与研究任务',
+        meta: '48×48px · 50 帧 · 1.7s',
+        download: 'Clawd-WorkingMark-Search.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Read.webp',
+        title: 'WorkingMark-Read',
+        desc: '读取文件：三点散开再落回，入场节奏比另外几种更慢',
+        meta: '48×48px · 100 帧 · 3.3s',
+        download: 'Clawd-WorkingMark-Read.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Code.webp',
+        title: 'WorkingMark-Code',
+        desc: '执行命令：四点网格跳动，对应 shell 里的调用',
+        meta: '48×48px · 100 帧 · 3.3s',
+        download: 'Clawd-WorkingMark-Code.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Write.webp',
+        title: 'WorkingMark-Write',
+        desc: '写入文件：三点推成一道波浪往前赶',
+        meta: '48×48px · 105 帧 · 3.5s',
+        download: 'Clawd-WorkingMark-Write.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Quill.webp',
+        title: 'WorkingMark-Quill',
+        desc: '书写：羽毛笔，内部状态名是 compose，也是全套里唯一的具象图形',
+        meta: '48×48px · 90 帧 · 3.0s',
+        download: 'Clawd-WorkingMark-Quill.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Blocked.webp',
+        title: 'WorkingMark-Blocked',
+        desc: '受阻：空心圆环定格不动，等待授权或人工介入',
+        meta: '48×48px · 62 帧 · 2.1s',
+        download: 'Clawd-WorkingMark-Blocked.webp',
+      },
+      {
+        key: 'working-marks/Clawd-WorkingMark-Grow.webp',
+        title: 'WorkingMark-Grow',
+        desc: '出现：一个点由大缩到小，标记首次挂到工具行时的入场',
+        meta: '48×48px · 10 帧 · 0.3s',
+        download: 'Clawd-WorkingMark-Grow.webp',
+      },
+    ],
+  },
 ]
 
 export const totalAssets = groups.reduce((n, g) => n + g.items.length, 0)

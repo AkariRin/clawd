@@ -41,7 +41,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,svg,webmanifest}'],
         runtimeCaching: [
           {
-            urlPattern: /\/[^?]*\.(?:gif|png|webm)$/i,
+            urlPattern: /\/[^?]*\.(?:gif|png|webp|webm)$/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'clawd-media',

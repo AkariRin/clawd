@@ -7,7 +7,7 @@
  */
 const PREFIX = '../assets/clawd/'
 
-const modules = import.meta.glob('../assets/clawd/**/*.{gif,png,webm,svg}', {
+const modules = import.meta.glob('../assets/clawd/**/*.{gif,png,webp,webm,svg}', {
   query: '?url',
   import: 'default',
 }) as Record<string, () => Promise<string>>
