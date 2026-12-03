@@ -180,9 +180,9 @@ export const groups: AssetGroup[] = [
     ],
   },
   {
-    id: 'extra',
-    title: '四、视频与逐帧接触表',
-    hint: '安装引导卡里的视频版本，以及从 Lottie 源数据逐帧重绘的接触表。',
+    id: 'video',
+    title: '四、安装引导视频',
+    hint: '安装引导卡片里的 Clawd-Laptop 视频版，随 ion-dist.asar 一起发布。',
     items: [
       {
         key: 'install-hub-clawd-laptop.webm',
@@ -191,27 +191,6 @@ export const groups: AssetGroup[] = [
         meta: '2750×1850 · webm',
         download: 'Clawd-Laptop.webm',
         kind: 'video',
-      },
-      {
-        key: 'clawd_laptop_sheet.png',
-        title: 'Clawd-Laptop 接触表',
-        desc: '全部 43 帧并排，用于核对逐帧渲染结果',
-        meta: '逐帧接触表',
-        download: 'Clawd-Laptop-frames.png',
-      },
-      {
-        key: 'clawd_snooze_sheet.png',
-        title: 'Clawd-Snooze 接触表',
-        desc: '全部 55 帧并排',
-        meta: '逐帧接触表',
-        download: 'Clawd-Snooze-frames.png',
-      },
-      {
-        key: 'clawd_stretch_sheet.png',
-        title: 'Clawd-Stretching 接触表',
-        desc: '全部 72 帧并排',
-        meta: '逐帧接触表',
-        download: 'Clawd-Stretching-frames.png',
       },
     ],
   },
