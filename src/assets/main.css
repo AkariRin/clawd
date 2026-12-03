@@ -1,27 +1,28 @@
+/* 取色自 claude.ai 的设计令牌：中性灰底 + clay 强调色 */
 :root {
   color-scheme: light dark;
 
-  --bg: #faf9f7;
-  --fg: #1f1e1d;
-  --muted: #6b6864;
+  --bg: #f6f6f6;
+  --fg: rgb(0 0 0 / 90%);
+  --muted: rgb(0 0 0 / 60%);
   --card-bg: #ffffff;
-  --line: #e6e2dc;
-  --line-strong: #d5cfc7;
-  --checker: rgb(0 0 0 / 3.5%);
+  --line: rgb(0 0 0 / 8%);
+  --line-strong: rgb(0 0 0 / 16%);
+  --checker: rgb(0 0 0 / 3%);
   --accent: #d97757;
-  --accent-soft: rgb(217 119 87 / 12%);
-  --accent-ink: #a8502f;
+  --accent-soft: rgb(217 119 87 / 10%);
+  --accent-ink: #a54518;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #191817;
-    --fg: #f0ede8;
-    --muted: #a39e96;
-    --card-bg: #221f1d;
-    --line: #35312d;
-    --line-strong: #4a443e;
-    --checker: rgb(255 255 255 / 3%);
+    --bg: #0b0b0b;
+    --fg: rgb(255 255 255 / 93%);
+    --muted: rgb(255 255 255 / 57%);
+    --card-bg: #161616;
+    --line: rgb(255 255 255 / 10%);
+    --line-strong: rgb(255 255 255 / 20%);
+    --checker: rgb(255 255 255 / 4%);
     --accent-soft: rgb(217 119 87 / 18%);
     --accent-ink: #efa284;
   }
