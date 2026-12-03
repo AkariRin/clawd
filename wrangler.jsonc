@@ -1,0 +1,17 @@
+// 纯静态 Worker：没有 main 入口，也没有 assets.binding。
+// Wrangler 会把 dist/ 直接作为静态资源托管，请求命中资源就返回文件、
+// 未命中则回退到 index.html，服务端不存在任何业务逻辑。
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "clawd",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./dist",
+    // SPA：未知路径回退到 index.html
+    "not_found_handling": "single-page-application",
+  },
+  // 不开放 *.workers.dev 子域，也不生成每次部署的预览 URL，
+  // 只通过控制台里绑定的自定义域访问
+  "workers_dev": false,
+  "preview_urls": false,
+}

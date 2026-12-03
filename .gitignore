@@ -29,6 +29,10 @@ coverage
 
 .eslintcache
 
+# Wrangler
+.wrangler
+.dev.vars*
+
 # Cypress
 /cypress/videos/
 /cypress/screenshots/
