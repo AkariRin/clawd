@@ -2,7 +2,6 @@
 
 Claude Desktop 里 Clawd 的全套素材，按动作归类，可在浏览器中预览并下载。
 
-![Build Status](https://img.shields.io/github/checks-status/AkariRin/clawd/master?style=for-the-badge)
 ![License](https://img.shields.io/github/license/AkariRin/clawd?style=for-the-badge)
 
 ## 内容
