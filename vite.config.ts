@@ -16,9 +16,9 @@ export default defineConfig({
       includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
       manifest: {
         id: '/',
-        name: 'Clawd 动画库',
+        name: 'Clawd 素材库',
         short_name: 'Clawd',
-        description: '从 Claude Desktop 本地包中恢复的 Clawd 动画集合',
+        description: 'Claude Desktop 中 Clawd 的动画、静态图与标识素材集合',
         lang: 'zh-CN',
         start_url: '/',
         scope: '/',

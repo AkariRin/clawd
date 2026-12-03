@@ -9,10 +9,9 @@ import { groups, totalAssets } from './clawd/catalog'
     <header class="masthead">
       <img class="mark" :src="clawdMark" alt="Clawd" width="66" height="52" />
       <div>
-        <h1>Clawd 动画库</h1>
+        <h1>Clawd 素材库</h1>
         <p class="sub">
-          从本机 Claude Desktop 7.37095.0.0 的 app.asar / ion-dist.asar 中恢复，共
-          {{ totalAssets }} 个素材。GIF 均由原始数据逐帧重绘，非录屏；滚动到卡片附近才会加载。
+          Claude Desktop 中 Clawd 的 {{ totalAssets }} 个素材，按动作归类，可直接预览与下载
         </p>
       </div>
     </header>
@@ -30,6 +29,6 @@ import { groups, totalAssets } from './clawd/catalog'
       </section>
     </main>
 
-    <footer>数据来源：resources/app.asar、resources/ion-dist.asar · 仅用于本地研究</footer>
+    <footer>素材来自 Claude Desktop · Clawd 角色与全部素材版权归 Anthropic 所有</footer>
   </div>
 </template>
