@@ -1,7 +1,25 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import clawdMark from './assets/clawd/remote-clawd-assets/clawd.svg'
 import ClawdCard from './components/ClawdCard.vue'
-import { groups, totalAssets } from './clawd/catalog'
+import { groups, totalAssets, type AssetItem } from './clawd/catalog'
+
+/** 代码里旧素材在上、新素材在下；渲染时反转，从下往上读，让最新素材排在最前 */
+function displayItems(items: AssetItem[]): AssetItem[] {
+  return [...items].reverse()
+}
+
+const VISIT_KEY = 'clawd:visited'
+/** 只有首次访问展示 NEW 角标，写入标记后刷新或再次访问即隐藏 */
+const showNew = ref(false)
+try {
+  if (!localStorage.getItem(VISIT_KEY)) {
+    showNew.value = true
+    localStorage.setItem(VISIT_KEY, '1')
+  }
+} catch {
+  // 浏览器禁用本地存储时按再次访问处理
+}
 </script>
 
 <template>
@@ -38,7 +56,12 @@ import { groups, totalAssets } from './clawd/catalog'
         </h2>
         <p class="hint">{{ group.hint }}</p>
         <div class="grid">
-          <ClawdCard v-for="item in group.items" :key="item.key" :item="item" />
+          <ClawdCard
+            v-for="item in displayItems(group.items)"
+            :key="item.key"
+            :item="item"
+            :show-new="showNew"
+          />
         </div>
       </section>
     </main>

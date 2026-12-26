@@ -10,6 +10,26 @@
     "hscale": 256
   },
   {
+    "name": "Climbing",
+    "cat": "Holiday",
+    "w": 24,
+    "h": 21,
+    "fps": 12,
+    "frames": 12,
+    "wscale": 192,
+    "hscale": 168
+  },
+  {
+    "name": "Cocoa",
+    "cat": "Holiday",
+    "w": 29,
+    "h": 19,
+    "fps": 12,
+    "frames": 50,
+    "wscale": 232,
+    "hscale": 152
+  },
+  {
     "name": "Confetti",
     "cat": "Reactive",
     "w": 41,
@@ -90,6 +110,46 @@
     "hscale": 128
   },
   {
+    "name": "Flipping",
+    "cat": "Holiday",
+    "w": 25,
+    "h": 27,
+    "fps": 12,
+    "frames": 14,
+    "wscale": 200,
+    "hscale": 216
+  },
+  {
+    "name": "Frozen",
+    "cat": "Holiday",
+    "w": 48,
+    "h": 24,
+    "fps": 12,
+    "frames": 46,
+    "wscale": 384,
+    "hscale": 192
+  },
+  {
+    "name": "HoldUp",
+    "cat": "Holiday",
+    "w": 24,
+    "h": 21,
+    "fps": 12,
+    "frames": 29,
+    "wscale": 192,
+    "hscale": 168
+  },
+  {
+    "name": "Hot",
+    "cat": "Holiday",
+    "w": 33,
+    "h": 16,
+    "fps": 12,
+    "frames": 88,
+    "wscale": 264,
+    "hscale": 128
+  },
+  {
     "name": "Hula",
     "cat": "Persona",
     "w": 30,
@@ -98,6 +158,16 @@
     "frames": 54,
     "wscale": 240,
     "hscale": 128
+  },
+  {
+    "name": "IceSkating",
+    "cat": "Holiday",
+    "w": 35,
+    "h": 19,
+    "fps": 12,
+    "frames": 39,
+    "wscale": 280,
+    "hscale": 152
   },
   {
     "name": "Jumping",
@@ -190,6 +260,46 @@
     "hscale": 136
   },
   {
+    "name": "Santa",
+    "cat": "Persona",
+    "w": 24,
+    "h": 31,
+    "fps": 12,
+    "frames": 40,
+    "wscale": 192,
+    "hscale": 248
+  },
+  {
+    "name": "Shades",
+    "cat": "Holiday",
+    "w": 27,
+    "h": 23,
+    "fps": 12,
+    "frames": 52,
+    "wscale": 216,
+    "hscale": 184
+  },
+  {
+    "name": "Shivering",
+    "cat": "Holiday",
+    "w": 24,
+    "h": 16,
+    "fps": 12,
+    "frames": 39,
+    "wscale": 192,
+    "hscale": 128
+  },
+  {
+    "name": "Sleigh",
+    "cat": "Holiday",
+    "w": 70,
+    "h": 47,
+    "fps": 12,
+    "frames": 39,
+    "wscale": 560,
+    "hscale": 376
+  },
+  {
     "name": "Spark",
     "cat": "Reactive",
     "w": 35,
@@ -198,6 +308,16 @@
     "frames": 73,
     "wscale": 280,
     "hscale": 248
+  },
+  {
+    "name": "Stretching",
+    "cat": "Holiday",
+    "w": 30,
+    "h": 20,
+    "fps": 12,
+    "frames": 72,
+    "wscale": 240,
+    "hscale": 160
   },
   {
     "name": "Swaying",

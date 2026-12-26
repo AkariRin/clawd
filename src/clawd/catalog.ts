@@ -7,6 +7,8 @@ export interface AssetItem {
   /** 下载时保存的文件名，用人类可读的写法而不是构建后的 hash */
   download: string
   kind?: 'image' | 'video'
+  /** 本次更新新增的素材，首次访问时在卡片上显示 NEW 角标 */
+  new?: boolean
 }
 
 export interface AssetGroup {
@@ -43,9 +45,21 @@ const QUEST: Record<string, [desc: string, meta: string]> = {
   Dizzy: ['晕头转向', '224×136px · 21 帧 · 3.9s'],
   Spark: ['闪光特效', '280×248px · 58 帧 · 6.5s'],
   Confetti: ['彩纸屑特效', '328×296px · 30 帧 · 3.3s'],
+  Climbing: ['背过身向上攀爬，中途回头张望', '192×168px · 12 帧 · 1.5s'],
+  Cocoa: ['冬季限定：捧着热可可小口啜饮', '232×152px · 18 帧 · 4.7s'],
+  Flipping: ['原地翻跟头，连翻带转', '200×216px · 13 帧 · 1.7s'],
+  Frozen: ['被冻成冰块，再破冰而出', '384×192px · 29 帧 · 4.3s'],
+  HoldUp: ['举起一只爪，接住掉下来的礼物', '192×168px · 15 帧 · 2.9s'],
+  Hot: ['热得直冒汗，趴着喘气', '264×128px · 31 帧 · 7.7s'],
+  IceSkating: ['滑冰：蹬冰滑行，身后溅起碎冰', '280×152px · 24 帧 · 3.7s'],
+  Santa: ['换上圣诞老人装扮：戴上圣诞帽，闭眼微笑', '192×248px · 26 帧 · 3.8s'],
+  Shades: ['戴上墨镜耍酷', '216×184px · 33 帧 · 4.8s'],
+  Shivering: ['冷得瑟瑟发抖，缩成一团', '192×128px · 32 帧 · 3.7s'],
+  Sleigh: ['驯鹿拉着雪橇，载着 Clawd 飞驰而过', '560×376px · 37 帧 · 3.7s'],
+  Stretching: ['伸展身体，活动筋骨', '240×160px · 34 帧 · 6.4s'],
 }
 
-function questItem(name: string): AssetItem {
+function questItem(name: string, isNew = false): AssetItem {
   const [desc, meta] = QUEST[name] ?? ['Clawd Quest 精灵动画', '']
   return {
     key: `clawd-quest-anims/${name}.gif`,
@@ -53,9 +67,14 @@ function questItem(name: string): AssetItem {
     desc,
     meta,
     download: `Clawd-Quest-${name}.gif`,
+    ...(isNew ? { new: true } : {}),
   }
 }
 
+/**
+ * 分组内按收录顺序从上往下排列：旧素材在上，新素材追加在末尾。
+ * 页面渲染时会反转顺序（从下往上读），让最新收录的素材排在最前面。
+ */
 export const groups: AssetGroup[] = [
   {
     id: 'work',
@@ -84,7 +103,7 @@ export const groups: AssetGroup[] = [
   {
     id: 'rest',
     title: '休息与放松',
-    hint: '窗口长时间没有输入后睡着、被唤醒时伸懒腰，以及打坐和静态姿态',
+    hint: '窗口长时间没有输入后睡着、被唤醒时伸懒腰，以及打坐、喝热可可和静态姿态',
     items: [
       {
         key: 'clawd-snooze.gif',
@@ -108,12 +127,14 @@ export const groups: AssetGroup[] = [
         meta: '2750×1850px · 静态',
         download: 'Clawd-Still.png',
       },
+      questItem('Stretching', true),
+      questItem('Cocoa', true),
     ],
   },
   {
     id: 'move',
     title: '移动',
-    hint: '行走、奔跑、横着快走和跳跃，出现在新对话页、Quest 与预览面板',
+    hint: '行走、奔跑、横着快走和跳跃，以及攀爬、滑冰、雪橇和桌宠的四套飞行装备',
     items: [
       questItem('Walking'),
       questItem('Running'),
@@ -127,12 +148,47 @@ export const groups: AssetGroup[] = [
       },
       questItem('Jumping'),
       questItem('JumpingHappy'),
+      {
+        key: 'clawd-resident-anims/Clawd-Hop.gif',
+        title: 'Clawd-Hop',
+        desc: '桌宠离目标较近时轻轻一跃：短跳落地扬起尘土',
+        meta: '184×108px · 13 帧 · 1.8s',
+        download: 'Clawd-Hop.gif',
+        new: true,
+      },
+      {
+        key: 'clawd-resident-anims/Clawd-Wingsuit.gif',
+        title: 'Clawd-Wingsuit',
+        desc: '桌宠被快速横向甩出时展开翼装：张开双臂滑翔着陆',
+        meta: '200×124px · 27 帧 · 3.0s',
+        download: 'Clawd-Wingsuit.gif',
+        new: true,
+      },
+      {
+        key: 'clawd-resident-anims/Clawd-Parachute.gif',
+        title: 'Clawd-Parachute',
+        desc: '桌宠从高处掉落时撑开降落伞：下坠开伞、飘落着陆',
+        meta: '252×188px · 22 帧 · 3.0s',
+        download: 'Clawd-Parachute.gif',
+        new: true,
+      },
+      {
+        key: 'clawd-resident-anims/Clawd-Jetpack.gif',
+        title: 'Clawd-Jetpack',
+        desc: '桌宠从远处被甩出时点火的喷气背包：推进、悬停再落地',
+        meta: '420×172px · 27 帧 · 3.0s',
+        download: 'Clawd-Jetpack.gif',
+        new: true,
+      },
+      questItem('Sleigh', true),
+      questItem('IceSkating', true),
+      questItem('Climbing', true),
     ],
   },
   {
     id: 'greet',
     title: '见面与互动',
-    hint: '挥手、探头、张望、转身和指向，Clawd 主动搭理你的那一类动作',
+    hint: '挥手、探头、张望、转身、指向，到举手和戴墨镜耍酷，Clawd 主动搭理你的那一类动作',
     items: [
       questItem('Waving'),
       {
@@ -153,12 +209,14 @@ export const groups: AssetGroup[] = [
       questItem('LookingAroundEyesOnly'),
       questItem('Pointing'),
       questItem('Turning'),
+      questItem('Shades', true),
+      questItem('HoldUp', true),
     ],
   },
   {
     id: 'emotion',
     title: '情绪反应',
-    hint: 'Quest 剧情里的表情：兴奋、捂脸、思考、灵光一现、失望和晕头转向',
+    hint: 'Quest 剧情里的表情：兴奋、捂脸、思考、灵光一现、失望、眩晕，以及冻僵、破冰和热到冒汗',
     items: [
       questItem('Excited'),
       questItem('Facepalm'),
@@ -166,12 +224,15 @@ export const groups: AssetGroup[] = [
       questItem('Lightbulb'),
       questItem('Disappointed'),
       questItem('Dizzy'),
+      questItem('Shivering', true),
+      questItem('Hot', true),
+      questItem('Frozen', true),
     ],
   },
   {
     id: 'dance',
     title: '舞蹈与庆祝',
-    hint: '摇摆、呼啦圈、街舞，以及设置页和 Code 庆祝页里的表演',
+    hint: '摇摆、呼啦圈、街舞、翻跟头、圣诞装扮，以及设置页和 Code 庆祝页里的表演',
     items: [
       questItem('Swaying'),
       questItem('Hula'),
@@ -191,6 +252,8 @@ export const groups: AssetGroup[] = [
         meta: '1189×800px · 48 帧 · 4.0s',
         download: 'Clawd-RacingCar.gif',
       },
+      questItem('Santa', true),
+      questItem('Flipping', true),
     ],
   },
   {

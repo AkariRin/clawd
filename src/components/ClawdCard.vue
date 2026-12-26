@@ -3,7 +3,7 @@ import { onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import type { AssetItem } from '@/clawd/catalog'
 import { loadAsset } from '@/clawd/loader'
 
-const props = defineProps<{ item: AssetItem }>()
+const props = defineProps<{ item: AssetItem; showNew?: boolean }>()
 
 const root = ref<HTMLElement | null>(null)
 const url = shallowRef<string>()
@@ -44,6 +44,7 @@ onBeforeUnmount(() => observer?.disconnect())
 <template>
   <figure ref="root" class="card">
     <div class="art">
+      <span v-if="item.new && showNew" class="new-chip">NEW</span>
       <video v-if="url && item.kind === 'video'" :src="url" autoplay loop muted playsinline />
       <img v-else-if="url" :src="url" :alt="item.title" />
       <span v-else-if="failed" class="placeholder">加载失败</span>
@@ -77,6 +78,7 @@ onBeforeUnmount(() => observer?.disconnect())
 }
 
 .art {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -84,6 +86,22 @@ onBeforeUnmount(() => observer?.disconnect())
   height: 200px;
   padding: 14px;
   background: repeating-conic-gradient(var(--checker) 0% 25%, transparent 0% 50%) 50% / 16px 16px;
+}
+
+.new-chip {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #d92d20;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  pointer-events: none;
 }
 
 .art img,
