@@ -1,5 +1,7 @@
 # Clawd 素材库
 
+*“Opus对了，Fable分钱”*
+
 Claude Desktop 里 Clawd 的全套素材，按动作归类，可在浏览器中预览并下载。
 
 ![License](https://img.shields.io/github/license/AkariRin/clawd?style=for-the-badge)
