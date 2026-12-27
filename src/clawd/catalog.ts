@@ -59,7 +59,7 @@ const QUEST: Record<string, [desc: string, meta: string]> = {
   Stretching: ['伸展身体，活动筋骨', '240×160px · 34 帧 · 6.4s'],
 }
 
-function questItem(name: string, isNew = false): AssetItem {
+function questItem(name: string): AssetItem {
   const [desc, meta] = QUEST[name] ?? ['Clawd Quest 精灵动画', '']
   return {
     key: `clawd-quest-anims/${name}.gif`,
@@ -67,7 +67,6 @@ function questItem(name: string, isNew = false): AssetItem {
     desc,
     meta,
     download: `Clawd-Quest-${name}.gif`,
-    ...(isNew ? { new: true } : {}),
   }
 }
 
@@ -127,14 +126,14 @@ export const groups: AssetGroup[] = [
         meta: '2750×1850px · 静态',
         download: 'Clawd-Still.png',
       },
-      questItem('Stretching', true),
-      questItem('Cocoa', true),
+      questItem('Stretching'),
+      questItem('Cocoa'),
     ],
   },
   {
     id: 'move',
     title: '移动',
-    hint: '行走、奔跑、横着快走和跳跃，以及攀爬、滑冰、雪橇和桌宠的四套飞行装备',
+    hint: '行走、奔跑、横着快走和跳跃，以及攀爬、滑冰、雪橇和桌宠被拎起与四套飞行装备',
     items: [
       questItem('Walking'),
       questItem('Running'),
@@ -154,7 +153,6 @@ export const groups: AssetGroup[] = [
         desc: '桌宠离目标较近时轻轻一跃：短跳落地扬起尘土',
         meta: '184×108px · 13 帧 · 1.8s',
         download: 'Clawd-Hop.gif',
-        new: true,
       },
       {
         key: 'clawd-resident-anims/Clawd-Wingsuit.gif',
@@ -162,7 +160,6 @@ export const groups: AssetGroup[] = [
         desc: '桌宠被快速横向甩出时展开翼装：张开双臂滑翔着陆',
         meta: '200×124px · 27 帧 · 3.0s',
         download: 'Clawd-Wingsuit.gif',
-        new: true,
       },
       {
         key: 'clawd-resident-anims/Clawd-Parachute.gif',
@@ -170,7 +167,6 @@ export const groups: AssetGroup[] = [
         desc: '桌宠从高处掉落时撑开降落伞：下坠开伞、飘落着陆',
         meta: '252×188px · 22 帧 · 3.0s',
         download: 'Clawd-Parachute.gif',
-        new: true,
       },
       {
         key: 'clawd-resident-anims/Clawd-Jetpack.gif',
@@ -178,11 +174,18 @@ export const groups: AssetGroup[] = [
         desc: '桌宠从远处被甩出时点火的喷气背包：推进、悬停再落地',
         meta: '420×172px · 27 帧 · 3.0s',
         download: 'Clawd-Jetpack.gif',
+      },
+      questItem('Sleigh'),
+      questItem('IceSkating'),
+      questItem('Climbing'),
+      {
+        key: 'clawd-resident-anims/Clawd-Carried.gif',
+        title: 'Clawd-Carried',
+        desc: '桌宠被抓住拎到半空：挣扎时瞪大眼睛、挥舞四肢，停稳后垂下晃腿',
+        meta: '112×96px · 18 帧 · 3.2s',
+        download: 'Clawd-Carried.gif',
         new: true,
       },
-      questItem('Sleigh', true),
-      questItem('IceSkating', true),
-      questItem('Climbing', true),
     ],
   },
   {
@@ -209,8 +212,8 @@ export const groups: AssetGroup[] = [
       questItem('LookingAroundEyesOnly'),
       questItem('Pointing'),
       questItem('Turning'),
-      questItem('Shades', true),
-      questItem('HoldUp', true),
+      questItem('Shades'),
+      questItem('HoldUp'),
     ],
   },
   {
@@ -224,9 +227,9 @@ export const groups: AssetGroup[] = [
       questItem('Lightbulb'),
       questItem('Disappointed'),
       questItem('Dizzy'),
-      questItem('Shivering', true),
-      questItem('Hot', true),
-      questItem('Frozen', true),
+      questItem('Shivering'),
+      questItem('Hot'),
+      questItem('Frozen'),
     ],
   },
   {
@@ -252,8 +255,8 @@ export const groups: AssetGroup[] = [
         meta: '1189×800px · 48 帧 · 4.0s',
         download: 'Clawd-RacingCar.gif',
       },
-      questItem('Santa', true),
-      questItem('Flipping', true),
+      questItem('Santa'),
+      questItem('Flipping'),
     ],
   },
   {
